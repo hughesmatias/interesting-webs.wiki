@@ -1,3 +1,7 @@
+Example promises resource
+http://jsfiddle.net/jsengel/aogu66fj/
+
+
 http://chariotsolutions.com/blog/post/angularjs-corner-using-promises-q-handle-asynchronous-calls/
 
 http://andyshora.com/promises-angularjs-explained-as-cartoon.html
